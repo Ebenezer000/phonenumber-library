@@ -32,12 +32,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/phonenumber-library.git"
+    "url": "https://github.com/ebenezer000/phonenumber-library.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/phonenumber-library/issues"
+    "url": "https://github.com/ebenezer000/phonenumber-library/issues"
   },
-  "homepage": "https://github.com/yourusername/phonenumber-library#readme",
+  "homepage": "https://github.com/ebenezer000/phonenumber-library#readme",
   "dependencies": {
     "google-libphonenumber": "^3.2.34"
   },
