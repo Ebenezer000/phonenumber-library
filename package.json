@@ -1,0 +1,59 @@
+{
+  "name": "phonenumber-library",
+  "version": "1.0.3",
+  "description": "A phone number library built on Google's libphonenumber with additional features",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "keywords": [
+    "phone",
+    "phonenumber",
+    "libphonenumber",
+    "validation",
+    "formatting",
+    "parsing",
+    "international"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/phonenumber-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/phonenumber-library/issues"
+  },
+  "homepage": "https://github.com/yourusername/phonenumber-library#readme",
+  "dependencies": {
+    "google-libphonenumber": "^3.2.34"
+  },
+  "devDependencies": {
+    "@types/google-libphonenumber": "^7.4.30",
+    "@types/jest": "^29.5.5",
+    "@types/node": "^20.5.9",
+    "@typescript-eslint/eslint-plugin": "^6.4.1",
+    "@typescript-eslint/parser": "^6.4.1",
+    "eslint": "^8.47.0",
+    "jest": "^29.6.4",
+    "prettier": "^3.0.3",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
